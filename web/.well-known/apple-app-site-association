@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["TEAMID.com.pavilionpay.cashiersdk"],
+        "components": [
+          { "/": "/cashier-return*", "comment": "Cashier return" }
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": ["TEAMID.com.pavilionpay.cashiersdk"]
+  }
+}
